@@ -4,9 +4,7 @@ Site sobre a carreira de Andrés Nicolás D'Alessandro, em português, inglês e
 
 > Projeto de estudo, **sem ligação oficial** com o atleta. Textos, fotos e marcas pertencem aos respectivos donos.
 
-| Início | Perfil |
-| --- | --- |
-| ![Capa do site](docs/imagens/inicio.png) | ![Página de perfil com a trajetória](docs/imagens/perfil.png) |
+![Capa do site](docs/imagens/inicio.png)
 
 ## Páginas
 
