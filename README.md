@@ -1,5 +1,7 @@
 # DALE10: site de fã do D'Alessandro
 
+**Português** · [English](README.en.md)
+
 Site sobre a carreira de Andrés Nicolás D'Alessandro, em português, inglês e espanhol. Projeto final da disciplina Web 1 do Curso Técnico em Informática da QI, feito por Bruno Rocha e Thiago Dias (2020) e reorganizado em 2026.
 
 > Projeto de estudo, **sem ligação oficial** com o atleta. Textos, fotos e marcas pertencem aos respectivos donos.
